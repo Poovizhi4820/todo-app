@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+
+    /* BACKGROUND IMAGE */
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 60px;
+}
+
+/* MAIN CARD */
+.container {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.9); /* transparent white */
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    text-align: center;
+}
+
+/* HEADING */
+h1 {
+    color: maroon;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* ADD BUTTON */
+#addBtn {
+    background: maroon;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    opacity: 0.85;
+}
+
+/* REPORT */
+.report {
+    margin-top: 20px;
+    padding: 12px;
+    background: #f5eaea;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.report h3 {
+    margin: 0 0 8px;
+    color: maroon;
+    text-align: center;
+}
+
+.report p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+/* TASK LIST */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    background: #f4f4f4;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+li.completed {
+    background: #d7f5d7;
+    color: green;
+    text-decoration: line-through;
+}
+
+li span {
+    flex: 1;
+    text-align: left;
+}
+
+/* TASK BUTTONS */
+.task-btn {
+    border: none;
+    margin-left: 6px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+}
+
+.done-btn {
+    background: #2e7d32;
+}
+
+.edit-btn {
+    background: #1976d2;
+}
+
+.delete-btn {
+    background: #d32f2f;
+}
+
+.task-btn:hover {
+    opacity: 0.85;
+}

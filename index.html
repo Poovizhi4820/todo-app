@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Todo List</h1>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <!-- REPORT SECTION -->
+    <div class="report">
+        <h3>Task Report</h3>
+        <p>Total Tasks: <span id="totalCount">0</span></p>
+        <p>Pending Tasks: <span id="pendingCount">0</span></p>
+        <p>Completed Tasks: <span id="completedCount">0</span></p>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
